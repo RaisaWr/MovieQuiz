@@ -10,13 +10,13 @@ import Foundation
 
 struct MostPopularMovies: Codable {
     let success: Bool
-    let errorMessage: String
+    let errorMessage: String?
     let items: [MostPopularMovie]
 }
 
 struct MostPopularMovie: Codable {
     let title: String
-    let rating: String
+    let rating: Double
     let imageURL: URL
 
     private enum CodingKeys: String, CodingKey {
