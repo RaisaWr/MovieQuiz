@@ -8,7 +8,7 @@
 import UIKit
 
 struct QuizStepViewModel {
-    let image: UIImage
+    let image: Data
     let text: String
     let counter: String
 }
